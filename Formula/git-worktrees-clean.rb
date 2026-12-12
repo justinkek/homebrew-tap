@@ -1,8 +1,8 @@
 class GitWorktreesClean < Formula
   desc "Remove git worktrees whose work has reached the default branch"
   homepage "https://github.com/justinkek/git-worktrees-clean"
-  url "https://github.com/justinkek/git-worktrees-clean/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "fad5bca198d56fcfc04232003398bfdd0fbb8eb3dcf0a4fb7a8c1b547682c08d"
+  url "https://github.com/justinkek/git-worktrees-clean/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "e6843f3ad40a5914c2b0b7b5f615e7be94773dab63f1e7adcd4b9b2117f6e30c"
 
   def install
     bin.install "git-worktrees-clean"
